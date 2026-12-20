@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width,
+    initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+<title>
+    HallBite
+</title>
+</head>
+<body>
+    <nav class="navbar">
+    <button class="tab-btn active" data-tab="home">Home</button>
+    <button class="tab-btn" data-tab="weekly-menu">Mess Menu</button>
+    <button class="tab-btn" data-tab="food-o-meter">Food-O-Meter</button>
+    <button class="tab-btn" data-tab="community">Community & Feedback</button>
+    
+</nav>
+<h1>HallBite</h1>
+<h2 class="subheading">Your Mess,Your Voice,Your Choice!</h2>
+<section class="home section active" id="home">
+    <h2 id="welcome">Welcome to HallBite!</h2>
+    
+    <p id="exploretoday">Explore today's meals and share your feedback.</p>
+    <section class="today-menu" id="today-menu">
+    <div class="section-heading">
+        <p class="eyebrow"></p>
+        <h2>Today's Menu</h2>
+        <p id="today-date"></p>
+    </div>
+    <div class="today-meals" id="today-meals">
+    </div> 
+</section> 
+
+</div>
+</section>
+<section class="weekly-menu section" id="weekly-menu">
+    <div class="section-heading">
+        <p class="eyebrow">PLAN YOUR MEALS</p>
+    </div>
+    <div class="menu-search">
+         <label for="menu-search-input">Search the weekly menu</label>
+         <input
+         type="text"
+         id="menu-search-input"
+         placeholder="Try searching for dosa, paneer, rice..."
+         >
+         <div id="search-results"></div>
+    </div>
+    <h2 class="menu-heading">Weekly Mess Menu</h2>
+    <p class="explore">Explore what's being served throughout the week.</p>
+    <div class="day-selector" id="day-selector">
+        <button class="day-btn"
+        data-day="Monday">Mon</button>
+        <button class="day-btn"
+        data-day="Tuesday">Tue</button>
+        <button class="day-btn"
+        data-day="Wednesday">Wed</button>
+        <button class="day-btn"
+        data-day="Thursday">Thu</button>
+        <button class="day-btn"
+        data-day="Friday">Fri</button>
+        <button class="day-btn"
+        data-day="Saturday">Sat</button>
+        <button class="day-btn"
+        data-day="Sunday">Sun</button>
+    </div>
+
+    <h3 class="selected-day" id="selected-day"></h3>
+
+    <div class="weekly-meals" id="weekly-meals"></div>
+</section>
+
+<section class="food-o-meter section" id="food-o-meter">
+    <div class="rating-heading">
+        <p class="eyebrow">YOUR FOOD,YOUR RATINGS</p>
+        <h2>Food-O-Meter</h2>
+        <p class="explore">Rate your meals and see what the  campus thinks!</p>
+
+    </div>
+    <div class="rating-section" id="rating-section">
+        <h3>Rate Your Food</h3>
+        <p>Select a dish and give it a rating out of 5.</p>
+    </div>
+
+<section class="dish-selection">
+    <label for="dish-select">Choose a dish</label>
+    <select id="dish-select">
+        <option value="">Select a dish</option>
+         <option value="Idli">Idli</option>
+    <option value="Sambar">Sambar</option>
+    <option value="Coconut Chutney">Coconut Chutney</option>
+    <option value="Rice">Rice</option>
+    <option value="Dal">Dal</option>
+    <option value="Vegetable Curry">Vegetable Curry</option>
+    <option value="Curd">Curd</option>
+    <option value="Banana">Banana</option>
+    <option value="Tea">Tea</option>
+    <option value="Chapati">Chapati</option>
+    <option value="Paneer Curry">Paneer Curry</option>
+    <option value="Dosa">Dosa</option>
+    <option value="Chutney">Chutney</option>
+    <option value="Beans Thoran">Beans Thoran</option>
+    <option value="Puff">Puff</option>
+    <option value="Vegetable Pulao">Vegetable Pulao</option>
+    <option value="Raita">Raita</option>
+    <option value="Poori">Poori</option>
+    <option value="Potato Masala">Potato Masala</option>
+    <option value="Rajma">Rajma</option>
+    <option value="Salad">Salad</option>
+    <option value="Samosa">Samosa</option>
+    <option value="Mixed Vegetable Curry">Mixed Vegetable Curry</option>
+    <option value="Upma">Upma</option>
+    <option value="Cabbage Thoran">Cabbage Thoran</option>
+    <option value="Sandwich">Sandwich</option>
+    <option value="Fried Rice">Fried Rice</option>
+    <option value="Gobi Manchurian">Gobi Manchurian</option>
+    <option value="Pongal">Pongal</option>
+    <option value="Biscuits">Biscuits</option>
+    <option value="Chana Masala">Chana Masala</option>
+    <option value="Appam">Appam</option>
+    <option value="Vegetable Stew">Vegetable Stew</option>
+    <option value="Mixed Vegetables">Mixed Vegetables</option>
+    <option value="Pazham Pori">Pazham Pori</option>
+    <option value="Masala Dosa">Masala Dosa</option>
+    <option value="Bread">Bread</option>
+    <option value="Omelette">Omelette</option>
+    <option value="Milk">Milk</option>
+    <option value="Special Veg Biryani">Special Veg Biryani</option>
+    <option value="Cake">Cake</option>
+    <option value="Juice">Juice</option>
+    </select>
+</section>
+<section class="dish-rating">
+    <label for="dish-rating">Your rating</label>
+    <select id="dish-rating">
+        <option value="">Select rating</option>
+        <option value="1">1 Star</option>
+        <option value="2">2 Star</option>
+        <option value="3">3 Star</option>
+        <option value="4">4 Star</option>
+        <option value="5">5 Star</option>
+    </select>
+    <button id="submit-rating">Submit Rating</button>
+</section>
+<p id="rating-message"></p>
+<div id="rating-results"></div>
+</section>
+<section class="community section" id="community">
+    <div class="community-heading">
+        <p class="eyebrow">YOUR VOICE MATTERS</p>
+        <h2>Community & Feedback</h2>
+        <p>Share your opinions and help improve your mess experience.</p>
+    </div>
+    <div class="poll-section">
+        <h3>Food Polls</h3>
+        <p>Participate in polls and let your preferences be heard.</p>
+        <div id="poll-container">
+
+        </div>
+        </div>
+        <div class="feedback-section">
+            <h3>Anonymous Feedback</h3>
+            <p>Tell us what can be improved. Your identity will not be collected by this form.</p>
+
+            <label for="feedback-category">Feedback category</label>
+            <select id="feedback-category">
+                <option value="">Select a category</option>
+                <option value="Food Quality">Food Quality</option>
+                <option value="Taste">Taste</option>
+                <option value="Hygiene">Hygiene</option>
+                <option value="Quantity">Quantity</option>
+                <option value="Variety">Variety</option>
+            </select>
+            <label for="feedback-message">Your feedback</label>
+            <textarea id="feedback-message" placeholder="Write your feedback here..."></textarea>
+            <button id="submit-feedback">Submit Feedback</button>
+            <p id="feedback-message-status"></p>
+        </div>
+    
+</section>
+<script src="script.js"></script>
+</body> 
+
+</html> 

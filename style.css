@@ -1,0 +1,369 @@
+ *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+ }
+
+ body{
+    font-family:Georgia;
+    background-color:beige;
+    color:black;
+    padding:30px;
+ }
+ h1{
+    color:darkgreen;
+    font-size:42px;
+    margin-bottom:0;
+ }
+ .subheading{
+    color:rgb(4, 66, 4);
+    font-size:30px;
+    margin-bottom: 25px;;
+ }
+ .eyebrow{
+    color:goldenrod;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:2px;
+    margin-bottom: 0px;
+ }
+.menu-heading{
+   color:darkgreen;
+   font-size:30px;
+   margin-bottom:10px;
+}
+.explore{
+   color:rgb(57, 83, 59);
+   font-size:16px;
+   margin-bottom:5px;
+}
+.day-selector{
+   display:flex;
+   gap:10px;
+   margin-top:15px;
+}
+.day-btn{
+   background-color:white;
+   color:darkgreen;
+   padding:10px 20px;
+   border:1px solid gray;
+   border-radius:20px;
+   cursor:pointer;
+}
+.day-btn:hover{
+   background-color:lightgreen;
+   border: 1px solid lightgreen;
+}
+.day-btn.active{
+   background-color:lightgreen;
+   color:blue;
+   border:2px solid gray;
+}
+.menu-search{
+   margin-top:25px;
+   margin-bottom: 25px;
+}
+.menu-search label{
+   display:block;
+   color: darkgreen;
+   font-size: 18px;
+   font-weight: bold;
+   margin-bottom: 10px;
+}
+#menu-search-input:focus{
+   border: 2px solid darkgreen;
+   outline: none;
+}
+.search-result-card{
+   background-color: white;
+   padding: 18px;
+   margin-top: 12px;
+   border:1px solid gray;
+   border-radius:12px;
+}
+.search-result-card h4{
+   color:darkgreen;
+   font-size: 18px;
+   margin-bottom: 8px;
+}
+.search-result-card p{
+   color: rgb(105, 167, 119);
+   line-height: 1.5;
+}
+#menu-search-input{
+   width: 350px;
+   height: 40px;
+   font-size: 18px;
+   padding: 10px 15px;
+   border-radius: 8px;
+}
+.meal-card{
+   background-color: rgb(191, 228, 196);
+   padding:20px;
+   margin-top: 15px;
+   border-radius: 12px;
+   border:1px solid lightgrey;
+}
+.meal-card h4{
+   color:darkgreen;
+   font-size: 20px;
+   margin-bottom: 8px;
+}
+.meal-card p{
+   color: rgb(40, 108, 123);
+   font-size: 17px;
+   line-height: 1.5;
+}
+.selected-day{
+   color:rgb(23, 174, 31) ;
+   font-size: 28px;
+   font-weight: bold;
+   margin-top: 25px;
+   margin-bottom: 15px;
+}
+.today-menu .section-heading h2{
+   color: rgb(23, 174, 31);
+   font-size: 30px;
+   font-weight: bold;
+   margin-top: 25px ;
+}
+#today-date{
+   color:gray;
+   font-size: 15px;
+   margin-top:5px;
+}
+.rating-heading{
+   margin-top: 45px;
+   margin-bottom: 25px;
+}
+.rating-heading h2{
+   color: darkgreen;
+   font-size: 30px;
+   margin-top: 8px;
+   margin-bottom: 12px;
+}
+.rating-section{
+   background-color: white;
+   border-radius: 15px;
+   padding: 25px;
+   margin-top: 20px;
+   border: 1px solid gray;
+   margin-bottom: 20px;
+}
+.rating-section h3{
+   color: darkgreen;
+   font-size:22px ;
+   margin-bottom: 10px;
+}
+.rating-section p{
+   color: rgb(23, 174, 31);
+   font-size: 16px;
+   line-height: 1.5;
+}
+.dish-selection label,
+.dish-rating label{
+   display: block;
+   color: darkgreen;
+   font-size: 17px;
+   font-weight: bold;
+   margin-bottom: 8px;
+ }
+ .dish-selection,
+.dish-rating{
+   margin-bottom: 18px;
+}
+ #dish-select,
+ #dish-rating{
+   display: block;
+   width:250px;
+   padding: 11px;
+   border: 1px solid gray;
+   border-radius: 8px;
+   font-size: 16px;
+   background-color: white;
+   color: darkgreen;
+ }
+#submit-rating:hover{
+   background-color: forestgreen;
+   
+}
+#submit-rating{
+   background-color: darkgreen;
+   color: white;
+   padding: 10px 20px;
+   border: 1px solid gray;
+   border-radius: 8px;
+   margin-top: 18px;
+   font-size: 16px;
+   cursor: pointer;
+}
+#rating-message{
+   color: darkgreen;
+   font-weight: bold;
+   margin-top: 15px;
+   font-size: 16px;
+}
+#rating-results{
+   display: flex;
+   flex-wrap: wrap;
+   gap: 15px;
+   margin-top: 20px;
+}
+.rating-card{
+   background-color: rgb(191, 228, 196);
+   color: darkgreen;
+   padding: 18px 22px;
+   border-radius: 12px;
+   border: 1px solid gray;
+   font-size: 17px;
+   font-weight: bold;
+}
+.community {
+    margin-top: 60px;
+}
+
+.community-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.community-heading h2 {
+    color: darkgreen;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.community-heading p {
+    color: #555;
+}
+
+.poll-section,
+.feedback-section {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.poll-section h3,
+.feedback-section h3 {
+    color: darkgreen;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.poll-section p,
+.feedback-section p {
+    color: #555;
+    line-height: 1.6;
+}
+
+#poll-container button {
+    background-color: darkgreen;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    margin: 10px 8px 10px 0;
+    cursor: pointer;
+}
+
+#poll-container button:hover:not(:disabled) {
+    background-color: goldenrod;
+}
+
+#poll-container button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#poll-container h4 {
+    color: darkgreen;
+    margin-top: 20px;
+}
+
+.feedback-section label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+#feedback-category,
+#feedback-message {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: Georgia;
+    font-size: 15px;
+}
+
+#feedback-message {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#submit-feedback {
+    background-color: darkgreen;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    margin-top: 18px;
+    cursor: pointer;
+}
+
+#submit-feedback:hover {
+    background-color: goldenrod;
+}
+
+#feedback-message-status {
+    color: darkgreen;
+    margin-top: 12px;
+    font-weight: bold;
+}
+.navbar{
+   display:flex;
+   justify-content: center;
+   gap: 15px;
+   flex-wrap: wrap;
+   margin:30px 0px;
+   
+}
+.tab-btn{
+   background-color: white;
+   color: darkgreen;
+   border: 1px solid gray;
+   padding: 12px 20px;
+   border-radius: 8px;
+   cursor: pointer;
+   font-family: Georgia;
+
+}
+.tab-btn.active{
+   background-color: darkgreen;
+   color: white;
+}
+.section{
+   display: none;
+}
+.section.active{
+   display: block;
+}
+.tab-btn:hover{
+   background-color: lightgreen;
+   color: black;
+}
+#welcome {
+   color: goldenrod;
+   font-size: 45px;
+   margin-top: 40px;
+   margin-bottom: 40px;
+}
+#exploretoday{
+   color: rgb(11, 112, 11);
+   font-size: 20px;
+
+}
